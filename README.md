@@ -6,6 +6,8 @@ Create a chaptered M4B audiobook from MP3 files on your Mac. Arrange chapters, a
 
 ## Download
 
+[Visit the BookForge website](https://evans-portfolio.github.io/bookforge-downloads/)
+
 [Browse official releases](https://github.com/Evans-portfolio/bookforge-downloads/releases)
 
 If the release list is empty, the first signed and notarized build is still pending. No separate audio tools are required.
@@ -16,7 +18,7 @@ If the release list is empty, the first signed and notarized build is still pend
 2. Open the disk image, drag BookForge into Applications and eject the image.
 3. Launch BookForge from Applications.
 
-The **BookForge-arm64.zip** asset is an alternative app archive. GitHub’s automatic source archives contain only this downloads repository.
+The **BookForge-arm64.zip** asset is an alternative app archive. GitHub’s automatic source archives contain only the public download instructions.
 
 ## Verify the download
 
