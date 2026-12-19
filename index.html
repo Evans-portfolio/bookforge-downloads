@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>BookForge — Audiobook creator for Mac</title>
+    <meta
+      name="description"
+      content="Turn MP3 files into one chaptered M4B audiobook for Apple Books. Arrange chapters, add artwork and export offline on your Mac."
+    />
+    <link rel="icon" href="icon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="site.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav class="wrap" aria-label="Main">
+        <a class="brand" href="./"><img src="icon.svg" alt="" />BookForge</a>
+        <a href="#features">Features</a><a href="#screenshots">Screenshots</a
+        ><a href="#faq">FAQ</a>
+        <button class="download small">
+          Download
+          <svg viewBox="0 0 24 24">
+            <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" />
+          </svg>
+        </button>
+      </nav>
+    </header>
+    <main>
+      <section class="hero wrap">
+        <div class="copy">
+          <div class="label">
+            <svg viewBox="0 0 24 24">
+              <path d="M2 10v4m5-8v12M12 2v20m5-15v10m5-7v4" /></svg
+            >Audiobook creator for Mac
+          </div>
+          <h1>Your audio.<br />Your books.<br /><em>Your way.</em></h1>
+          <p>
+            Turn your MP3 files into one beautifully chaptered audiobook for
+            Apple Books. All on your Mac.
+          </p>
+          <button class="download primary">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M16.7 1c.1 2.5-2 5.1-4.6 5.1C12 3.6 14.2 1.3 16.7 1ZM20.9 8.5c-4.1 2.5-3.4 7.2.7 8.8-1.1 3-3 5.7-5 5.7-1.6 0-2.4-1-4.3-1s-2.8 1-4.2 1C5 23 1.9 16.8 2 12.8c0-4.1 2.7-6.5 5.9-6.5 1.6 0 3.1 1.1 4.3 1.1 1.3 0 2.8-1.2 4.6-1.2 1.5 0 3.1.6 4.1 2.3Z"
+              /></svg
+            >Download for macOS
+          </button>
+          <small
+            >Apple silicon &nbsp;·&nbsp; DMG &nbsp;·&nbsp; Official releases</small
+          >
+        </div>
+        <div class="art">
+          <div class="waves" aria-hidden="true"></div>
+          <div class="book">
+            <img
+              src="cover.jpg"
+              alt="North of Quiet by Elin Dahl, an illustrated sample cover with a sunset over a fjord"
+            />
+          </div>
+          <div class="player">
+            <button id="play" aria-label="Play instrumental sample">
+              <svg viewBox="0 0 24 24"><path d="M7 4v16l13-8Z" /></svg>
+            </button>
+            <div class="sound">
+              <strong>North of Quiet</strong>
+              <div class="track">
+                <div id="wave"></div>
+                <output>0:00</output>
+              </div>
+            </div>
+            <audio src="sample.mp3" preload="metadata"></audio>
+          </div>
+        </div>
+      </section>
+      <section id="features" aria-label="Features">
+        <div class="wrap grid">
+          <article>
+            <svg viewBox="0 0 32 32">
+              <path d="M3 9h3m5 0h18M3 16h3m5 0h13M3 23h3m5 0h16" />
+            </svg>
+            <h2>Chapters in order</h2>
+            <p>
+              Drop in your MP3s. BookForge sorts them by number. Drag to
+              rearrange or rename any chapter.
+            </p>
+          </article>
+          <article>
+            <svg viewBox="0 0 32 32">
+              <rect x="4" y="4" width="24" height="24" rx="4" />
+              <circle cx="12" cy="12" r="3" />
+              <path d="m5 25 7-6 4 3 6-8 6 7" />
+            </svg>
+            <h2>Make it yours</h2>
+            <p>
+              Add cover art, author, narrator and book details. Your original
+              files stay untouched.
+            </p>
+          </article>
+          <article>
+            <svg viewBox="0 0 32 32">
+              <path d="M16 9Q9 4 3 6v20q7-2 13 2 6-4 13-2V6q-6-2-13 3v19" />
+            </svg>
+            <h2>Ready for Apple Books</h2>
+            <p>
+              Export one M4B with chapter markers so listeners can jump straight
+              to the part they want.
+            </p>
+          </article>
+          <article>
+            <svg viewBox="0 0 32 32">
+              <rect x="6" y="13" width="20" height="16" rx="4" />
+              <path d="M10 13V9a6 6 0 0 1 12 0v4m-6 6v4" />
+            </svg>
+            <h2>Private by design</h2>
+            <p>
+              Work offline from start to finish. Your audio stays on your Mac,
+              with no account or uploads.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section id="screenshots" class="wrap">
+        <h2>Inside BookForge</h2>
+        <div class="shots">
+          <figure>
+            <a href="chapters.png"
+              ><img
+                loading="lazy"
+                src="chapters.png"
+                alt="BookForge editor with four draggable chapters and cover artwork"
+            /></a>
+            <figcaption>Arrange and rename chapters</figcaption>
+          </figure>
+          <figure>
+            <a href="details.png"
+              ><img
+                loading="lazy"
+                src="details.png"
+                alt="Book details expanded with title, author, narrator, genre, year and description"
+            /></a>
+            <figcaption>Edit book details and artwork</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section id="faq" class="wrap">
+        <h2>Common questions</h2>
+        <details>
+          <summary>Which Macs can run BookForge?</summary>
+          <p>
+            The current test build is for Apple silicon Macs. Intel Mac, Windows
+            and Linux builds are unavailable.
+          </p>
+        </details>
+        <details>
+          <summary>Do I need to install FFmpeg?</summary>
+          <p>
+            No. The Mac installer includes FFmpeg and FFprobe for reading and
+            converting your audio.
+          </p>
+        </details>
+        <details>
+          <summary>How do I listen in Apple Books?</summary>
+          <p>
+            After exporting, drag the M4B file into Books on your Mac. Open the
+            audiobook and use the chapter list to navigate.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a class="brand" href="./"><img src="icon.svg" alt="" />BookForge</a
+      ><button class="download">Download for macOS</button>
+    </footer>
+    <dialog aria-labelledby="title">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <h2 id="title">BookForge for Mac</h2>
+      <p id="notice">
+        The public release is pending Apple notarization. Please check back for
+        the verified installer.
+      </p>
+      <a hidden download href="BookForge-arm64.dmg">Download test DMG</a>
+    </dialog>
+  </body>
+</html>

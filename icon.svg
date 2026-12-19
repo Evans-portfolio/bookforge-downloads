@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="pine" x1="0.28" y1="0" x2="0.68" y2="1">
+      <stop stop-color="#24645b"/><stop offset=".52" stop-color="#124b44"/><stop offset="1" stop-color="#08322f"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="#7aafa1"/><stop offset=".52" stop-color="#1a544b"/><stop offset="1" stop-color="#062923"/>
+    </linearGradient>
+    <linearGradient id="copper" x2="0.22" y2="1">
+      <stop stop-color="#ffbc79"/><stop offset="1" stop-color="#f17b49"/>
+    </linearGradient>
+    <linearGradient id="left">
+      <stop stop-color="#fffcef"/><stop offset=".72" stop-color="#fff5df"/><stop offset="1" stop-color="#e8d7b9"/>
+    </linearGradient>
+    <linearGradient id="right">
+      <stop stop-color="#f6e6cb"/><stop offset=".35" stop-color="#fff9e9"/><stop offset="1" stop-color="#fffdf5"/>
+    </linearGradient>
+  </defs>
+  <path d="M393 100H631C739 100 804 100 864 160C924 220 924 285 924 393V631C924 739 924 804 864 864C804 924 739 924 631 924H393C285 924 220 924 160 864C100 804 100 739 100 631V393C100 285 100 220 160 160C220 100 285 100 393 100Z" fill="url(#pine)" stroke="url(#rim)" stroke-width="6"/>
+  <g fill="url(#copper)">
+    <rect x="309" y="350" width="54" height="93" rx="27"/>
+    <rect x="397" y="287" width="54" height="188" rx="27"/>
+    <rect x="485" y="220" width="54" height="306" rx="27"/>
+    <rect x="573" y="287" width="54" height="188" rx="27"/>
+    <rect x="661" y="350" width="54" height="93" rx="27"/>
+  </g>
+  <path fill="#042725" opacity=".48" d="M219 551Q219 537 234 539Q394 550 512 650Q630 550 790 539Q805 537 805 551V733Q805 749 787 749Q633 746 526 795Q512 801 498 795Q391 746 237 749Q219 749 219 733Z"/>
+  <path fill="#d7c29d" d="M219 534Q219 520 234 522Q394 533 512 633Q630 533 790 522Q805 520 805 534V716Q805 732 787 732Q633 729 526 778Q512 784 498 778Q391 729 237 732Q219 732 219 716Z"/>
+  <path fill="#113f39" d="M242 517L512 646L782 517V705Q621 708 512 774Q403 708 242 705Z"/>
+  <path fill="url(#left)" d="M263 479Q263 461 281 465C380 483 452 527 512 593V764C448 711 365 681 278 674Q263 673 263 658Z"/>
+  <path fill="url(#right)" d="M761 479Q761 461 743 465C644 483 572 527 512 593V764C576 711 659 681 746 674Q761 673 761 658Z"/>
+</svg>
